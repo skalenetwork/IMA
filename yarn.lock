@@ -1799,18 +1799,18 @@
   dependencies:
     "@skalenetwork/skale-manager-interfaces" "^3.2.0-develop.0"
 
-"@skalenetwork/skale-contracts-ethers-v6@^2.0.0-develop.6":
-  version "2.0.0-develop.6"
-  resolved "https://registry.yarnpkg.com/@skalenetwork/skale-contracts-ethers-v6/-/skale-contracts-ethers-v6-2.0.0-develop.6.tgz#b141481221d93dee88fd637ea33d3097ec1a769e"
-  integrity sha512-x3nB3MVM48AuJtzgxnvuKE7XZB7qYdOvXh5Fooi5tW83u0tPnmLQPCoIGrOpbQKRdwQEYCYo83pnpXc+SInz6g==
+"@skalenetwork/skale-contracts-ethers-v6@^2.0.0-develop.7":
+  version "2.0.0-merge.0"
+  resolved "https://registry.yarnpkg.com/@skalenetwork/skale-contracts-ethers-v6/-/skale-contracts-ethers-v6-2.0.0-merge.0.tgz#ee669f434c019d5dff77e3afd556d54d149c8827"
+  integrity sha512-JqT1YuV2RNWt4VlecVmFQI47QPqf5+17FyKCkHK9cqPCyFwg6xeMO2sFtDP2AGS5EVb9ikxZ5Vjyh1LyctExiA==
   dependencies:
-    "@skalenetwork/skale-contracts" "2.0.0-develop.6"
+    "@skalenetwork/skale-contracts" "2.0.0-merge.0"
     ethers "^6.13.5"
 
-"@skalenetwork/skale-contracts@2.0.0-develop.6":
-  version "2.0.0-develop.6"
-  resolved "https://registry.yarnpkg.com/@skalenetwork/skale-contracts/-/skale-contracts-2.0.0-develop.6.tgz#6bccba8b259a4df5de93d4956c18f4592b5c3715"
-  integrity sha512-+n3TQDgiqK7D7yhRnz3+U7dvd4/8QWsn8hm7CHIMs+I0obs5tDP9eCoCZBNObVDeX1aItrW32VYeTvcJuqIrkA==
+"@skalenetwork/skale-contracts@2.0.0-merge.0":
+  version "2.0.0-merge.0"
+  resolved "https://registry.yarnpkg.com/@skalenetwork/skale-contracts/-/skale-contracts-2.0.0-merge.0.tgz#e5aa916f5818a84b7d753eb320d74bde242230cb"
+  integrity sha512-gYqvPAK0N2i5uObU91OEuwkc6oMlH861TR2+yQ3W7V2OGtUgGnChTvoQUFfEr7tUlJPAF79bT/aht/6FALHABA==
   dependencies:
     "@renovatebot/pep440" "^4.1.0"
     axios "^1.4.0"
@@ -1827,10 +1827,10 @@
   resolved "https://registry.yarnpkg.com/@skalenetwork/skale-manager-interfaces/-/skale-manager-interfaces-3.2.0.tgz#41f654c469c8b2e067f4f89784824c19b1fee7b4"
   integrity sha512-nf74ZAI4T2MZfPNkmFa1hUv9PrFuMBa120lL3C4BS0m1CzimPY+sRjjy8VQFpno0yzXcWncpRjJpY2I83YcEsA==
 
-"@skalenetwork/upgrade-tools@4.0.0-develop.8":
-  version "4.0.0-develop.8"
-  resolved "https://registry.yarnpkg.com/@skalenetwork/upgrade-tools/-/upgrade-tools-4.0.0-develop.8.tgz#b66218da03dd7ec61ca4c703453dac97fb6dd613"
-  integrity sha512-ngqyOHYOsONmSvOqehO4Ft5dwKXeUz4omjbNi2uY+a/X/VqwC7x4v0SgA5mBphnIIRcNGuBHoJVym3TFJf6Btw==
+"@skalenetwork/upgrade-tools@4.0.0-develop.15":
+  version "4.0.0-develop.15"
+  resolved "https://registry.yarnpkg.com/@skalenetwork/upgrade-tools/-/upgrade-tools-4.0.0-develop.15.tgz#8736b32224acf29fec6a1ca0a727570631e3a918"
+  integrity sha512-XsET/eqL58znsbWUw7DnWoNfdnR7X0PtN7nlNmc9aOfdk4zVv4+egjug/iXlTR0PWVEMR6cppUabjW7F2d4baQ==
   dependencies:
     "@nomicfoundation/hardhat-ethers" "^3.0.0"
     "@nomicfoundation/hardhat-verify" "2.1.1"
@@ -1839,7 +1839,7 @@
     "@safe-global/api-kit" "^4.0.1"
     "@safe-global/protocol-kit" "^6.1.2"
     "@safe-global/safe-core-sdk-types" "^5.1.0"
-    "@skalenetwork/skale-contracts-ethers-v6" "^2.0.0-develop.6"
+    "@skalenetwork/skale-contracts-ethers-v6" "^2.0.0-develop.7"
     "@types/mocha" "^9.1.0"
     axios "^1.4.0"
     ethereumjs-util "^7.1.4"

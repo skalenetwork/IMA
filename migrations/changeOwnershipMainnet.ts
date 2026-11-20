@@ -46,37 +46,9 @@
  */
 
 import { ethers } from "hardhat";
-import { Transaction } from "ethers";
 import { skaleContracts } from "@skalenetwork/skale-contracts-ethers-v6";
 import { EoaSubmitter, InstanceAdmin, InstanceAdminOptions, SafeSubmitter } from "@skalenetwork/upgrade-tools";
 import { contracts } from "./deployMainnet";
-
-// When several proxies share one ProxyAdmin, InstanceAdmin creates one ownership transfer of that
-// ProxyAdmin per proxy and submits all of them (it filters duplicates only for logging).
-// The second transfer reverts, so drop identical transactions before submitting.
-function removeDuplicates(transactions: Transaction[]) {
-    const seen = new Set<string>();
-    return transactions.filter(transaction => {
-        const key = `${transaction.to}:${transaction.data}`;
-        if (seen.has(key)) {
-            return false;
-        }
-        seen.add(key);
-        return true;
-    });
-}
-
-class UniqueEoaSubmitter extends EoaSubmitter {
-    async submit(transactions: Transaction[]) {
-        await super.submit(removeDuplicates(transactions));
-    }
-}
-
-class UniqueSafeSubmitter extends SafeSubmitter {
-    async submit(transactions: Transaction[]) {
-        await super.submit(removeDuplicates(transactions));
-    }
-}
 
 // DEFAULT_ADMIN_ROLE is not listed: InstanceAdmin always handles it
 export const rolesToCheck = [
@@ -144,10 +116,10 @@ async function main() {
     // InstanceAdmin compares addresses as strings, so they must be checksummed
     if (process.env.MULTISIG_OWNER) {
         oldOwner = ethers.getAddress(process.env.MULTISIG_OWNER);
-        submitter = new UniqueSafeSubmitter(oldOwner);
+        submitter = new SafeSubmitter(oldOwner);
     } else {
         oldOwner = (await ethers.getSigners())[0].address;
-        submitter = new UniqueEoaSubmitter();
+        submitter = new EoaSubmitter();
     }
     const newOwner = ethers.getAddress(process.env.NEW_OWNER);
     if (newOwner === oldOwner) {
